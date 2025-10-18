@@ -1,0 +1,27 @@
+    1  cd goit
+    2  git config --global user.name "Natali"
+    3  git config --global user.email "antoniuknataliia@gmail.com"
+    4  git clone https://github.com/NataliaLatsyk/HW_10.git
+    5  ls
+    6  cd HW_10
+    7  git status
+    8  git add .
+    9  git status
+   10  git commit -m "task 1"
+   11  git status
+   12  git add .
+   13  git status
+   14  git commit -m "task2"
+   15  git branch develop
+   16  git checkout develop
+   17  git add .
+   18  git status
+   19  git commit -m "task 3"
+   20  git status
+   21  git add .
+   22  git commit -m "task 3"
+   23  git checkout main
+   24  git merge develop
+   25  pwd
+   26  cd goit/HW_10/
+   27  history > command_list.csv
